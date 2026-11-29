@@ -1,0 +1,18 @@
+// Self-hosted Latin subsets. Both files are preloaded in index.html, so keep
+// the paths in sync.
+
+@font-face {
+  font-family: 'Chewy';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/chewy-latin-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Quicksand';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/assets/fonts/quicksand-latin-variable.woff2') format('woff2');
+}
