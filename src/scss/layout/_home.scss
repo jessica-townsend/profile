@@ -12,8 +12,23 @@
     max-width: 40rem;
   }
 
+  &__eyebrow {
+    font-family: $secondary-font;
+    font-size: $font-size-display;
+    line-height: 1.1;
+    margin: 0;
+  }
+
   &__lead {
     margin-block: 1rem;
+    line-height: 1.75;
+  }
+
+  // The h1 is semantic only: it reads as the first sentence of the summary.
+  &__title,
+  &__summary {
+    display: inline;
+    font: inherit;
   }
 
   &__scroll {
